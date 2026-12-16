@@ -13,6 +13,7 @@ Fast, direct file sharing between your devices. No internet needed for transfers
   <img src="screenshots/shot3.jpg" width="180">
   <img src="screenshots/shot4.jpg" width="180">
   <img src="screenshots/shot5.jpg" width="180">
+  <img src="screenshots/shot6.jpg" width="180">
 </p>
 
 ## ✨ Features
